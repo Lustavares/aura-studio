@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="pt-BR">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>STUDIO AURA | Interior Design</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-tint": "#e9c176",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "on-secondary-fixed-variant": "#474746",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "error": "#ffb4ab",
+                        "inverse-on-surface": "#313030",
+                        "surface-dim": "#131313",
+                        "primary-fixed-dim": "#e9c176",
+                        "secondary": "#c8c6c5",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#261900",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "on-background": "#e5e2e1",
+                        "primary": "#e9c176",
+                        "on-primary-container": "#4e3700",
+                        "inverse-primary": "#775a19",
+                        "on-secondary": "#313030",
+                        "inverse-surface": "#e5e2e1",
+                        "surface": "#131313",
+                        "on-primary": "#412d00",
+                        "primary-container": "#c5a059",
+                        "tertiary": "#c8c6c6",
+                        "outline": "#9a8f80",
+                        "on-tertiary": "#303030",
+                        "on-error": "#690005",
+                        "surface-container-high": "#2a2a2a",
+                        "primary-fixed": "#ffdea5",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface-container": "#201f1f",
+                        "on-surface-variant": "#d1c5b4",
+                        "tertiary-container": "#a7a5a5",
+                        "outline-variant": "#4e4639",
+                        "surface-variant": "#353534",
+                        "secondary-container": "#474746",
+                        "surface-container-low": "#1c1b1b",
+                        "background": "#131313",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "on-secondary-container": "#b7b5b4",
+                        "surface-bright": "#3a3939",
+                        "surface-container-highest": "#353534",
+                        "on-tertiary-container": "#3b3b3b",
+                        "on-surface": "#e5e2e1",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "24px",
+                        "section-padding": "160px",
+                        "gutter": "32px",
+                        "margin-tablet": "40px",
+                        "unit": "8px",
+                        "margin-desktop": "80px",
+                        "container-max-width": "1440px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Bodoni Moda"],
+                        "body-md": ["Montserrat"],
+                        "label-lg": ["Montserrat"],
+                        "headline-md": ["Bodoni Moda"],
+                        "headline-lg-mobile": ["Bodoni Moda"],
+                        "display-lg-mobile": ["Bodoni Moda"],
+                        "label-sm": ["Montserrat"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "body-lg": ["Montserrat"],
+                        "headline-sm": ["Bodoni Moda"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "300" }],
+                        "label-lg": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.2em", "fontWeight": "500" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "display-lg-mobile": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "label-sm": ["10px", { "lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "500" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "300" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Base Resets & Custom Scrollbar */
+        html { scroll-behavior: initial; } /* Disabled for Lenis */
+        body { 
+            cursor: none; /* Hide default cursor for custom gallery cursor */
+            overflow-x: hidden;
+        }
+        
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0e0e0e; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #353534; 
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #e9c176; 
+        }
+
+        /* Design Tokens */
+        .ghost-border { border: 1px solid #333333; }
+        .gold-divider { border-bottom: 1px solid #e9c176; }
+        .dark-air { padding-top: 160px; padding-bottom: 160px; }
+        
+        /* Liquid Glass / Refraction */
+        .liquid-glass {
+            background: rgba(19, 19, 19, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+        }
+
+        /* Custom Cursor */
+        .custom-cursor {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 12px;
+            height: 12px;
+            background-color: #e9c176;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+            transition: width 0.3s, height 0.3s, background-color 0.3s, mix-blend-mode 0.3s;
+            mix-blend-mode: difference;
+        }
+        .custom-cursor.active {
+            width: 40px;
+            height: 40px;
+            background-color: white;
+            mix-blend-mode: exclusion;
+        }
+
+        /* Lenis Setup */
+        html.lenis, html.lenis body {
+            height: auto;
+            width: 100vw;
+        }
+        .lenis.lenis-smooth {
+            scroll-behavior: auto !important;
+        }
+        .lenis.lenis-smooth [data-lenis-prevent] {
+            overscroll-behavior: contain;
+        }
+        .lenis.lenis-stopped {
+            overflow: hidden;
+        }
+        .lenis.lenis-smooth iframe {
+            pointer-events: none;
+        }
+
+        /* Magnetic Button Utility */
+        .magnetic-wrap {
+            display: inline-block;
+        }
+
+        /* Utility classes for GSAP */
+        .gsap-reveal { opacity: 0; transform: translateY(40px); }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary/30 selection:text-primary min-h-[100dvh] flex flex-col">
+
+    <!-- Custom Cursor Element -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+
+    <!-- TopNavBar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 transition-all duration-500 ease-in-out liquid-glass">
+        <a class="font-display-lg text-headline-sm tracking-tighter text-primary dark:text-primary hover:opacity-80 transition-opacity duration-300 interactive-element" href="#">STUDIO AURA</a>
+        
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="font-label-lg text-label-lg uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 interactive-element" href="#method">Método</a>
+            <a class="font-label-lg text-label-lg uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 interactive-element" href="#portfolio">Portfólio</a>
+            <a class="font-label-lg text-label-lg uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 interactive-element" href="#vision">Visão</a>
+            <a class="font-label-lg text-label-lg uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 interactive-element" href="#contact">Contato</a>
+        </div>
+        
+        <div class="magnetic-wrap hidden md:block">
+            <a class="magnetic-target inline-flex items-center justify-center px-6 py-3 border border-primary text-primary font-label-lg text-label-lg uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors duration-300 interactive-element" href="#contact">Consultoria</a>
+        </div>
+        
+        <button class="md:hidden text-primary interactive-element">
+            <span class="material-symbols-outlined text-3xl">menu</span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[100dvh] w-full flex items-center justify-center overflow-hidden px-margin-mobile md:px-margin-desktop text-center">
+        <div class="absolute inset-0 w-full h-full bg-surface-container-lowest z-0">
+            <!-- Background Video -->
+            <video autoplay loop muted playsinline class="w-full h-full object-cover opacity-50">
+                <source src="src/assets/interior-dark-video.mp4" type="video/mp4">
+            </video>
+            <!-- Gradient Overlay for readability -->
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-4xl flex flex-col items-center gap-8 mt-20">
+            <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-background leading-none tracking-tighter gsap-reveal mx-auto" style="max-width: 15ch;">
+                Transformando espaços em <span class="text-primary italic">experiências sensoriais.</span>
+            </h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-[50ch] mx-auto gsap-reveal delay-100">
+                O verdadeiro luxo não grita, ele sussurra. Criamos refúgios imersivos que respeitam o silêncio visual e exaltam o detalhe.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center gap-6 mt-4 gsap-reveal delay-200">
+                <div class="magnetic-wrap">
+                    <a class="magnetic-target inline-flex items-center justify-center px-8 py-4 bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-widest hover:bg-primary-container transition-colors duration-300 interactive-element" href="#portfolio">
+                        Nosso Portfólio
+                    </a>
+                </div>
+                <div class="magnetic-wrap">
+                    <a class="magnetic-target inline-flex items-center justify-center px-8 py-4 ghost-border text-on-background font-label-lg text-label-lg uppercase tracking-widest hover:border-primary hover:text-primary transition-colors duration-300 interactive-element gap-3" href="#">
+                        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.003 2a9.974 9.974 0 0 1 7.07 2.932l.148 .153a10 10 0 0 1 0 13.834l-.148 .153a9.974 9.974 0 0 1 -13.064 .62l-3.328 1.109a1 1 0 0 1 -1.265 -1.265l1.109 -3.328a9.974 9.974 0 0 1 .62 -13.064l.153 -.148a9.974 9.974 0 0 1 8.705 -1l.08 .027z" opacity="0.2"/>
+                            <path d="M16.146 11.233a2.41 2.41 0 0 1 1.057 1.942l.004 .213c0 1.258 -.897 2.378 -2.155 2.656c-1.348 .298 -2.71 .069 -3.896 -.655a15.894 15.894 0 0 1 -3.208 -2.593a15.894 15.894 0 0 1 -2.593 -3.208c-.724 -1.186 -.953 -2.548 -.655 -3.896c.278 -1.258 1.398 -2.155 2.656 -2.155c.801 0 1.542 .388 1.986 1.025l1.096 1.565c.421 .602 .532 1.365 .3 2.05l-.13 .39a1.01 1.01 0 0 0 .19 1.066l.056 .058l.191 .18a10.976 10.976 0 0 0 1.621 1.238l.142 .085a1.01 1.01 0 0 0 1.099 -.132l.34 -.289c.563 -.48 1.35 -.594 2.029 -.308l1.637 .691a2 2 0 0 1 .033 -.018z"/>
+                        </svg>
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process (Method) Section -->
+    <section class="py-32 md:py-48 px-margin-mobile md:px-margin-desktop bg-surface relative" id="method">
+        <div class="max-w-container-max-width mx-auto flex flex-col">
+            <!-- Header (Parallax Text) -->
+            <div class="w-full flex flex-col md:flex-row justify-between items-start md:items-end mb-16 md:mb-24 relative z-10 parallax-text" data-speed="0.85">
+                <div class="max-w-2xl">
+                    <h2 class="font-headline-md text-headline-lg-mobile md:text-headline-lg text-primary mb-6 gsap-reveal">Nosso Método</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed gsap-reveal delay-100">Uma abordagem curatorial e meticulosa para design de interiores, priorizando a substância e a quietude visual. Transformamos espaços vazios em galerias de vida.</p>
+                </div>
+            </div>
+            
+            <!-- Cinematic Video Block (Double-Bezel Architecture) -->
+            <div class="w-full h-[60vh] md:h-[80vh] relative mb-24 z-0 rounded-[2rem] p-1.5 bg-white/5 ring-1 ring-white/10 cinematic-wrapper gsap-reveal" style="will-change: transform; transform: translateZ(0);">
+                <div class="w-full h-full relative overflow-hidden rounded-[calc(2rem-0.375rem)] shadow-[inset_0_1px_1px_rgba(255,255,255,0.15)]">
+                    <video muted playsinline preload="auto" class="w-full h-full object-cover opacity-90 cinematic-video transform origin-center" style="will-change: transform; transform: translateZ(0) scale(1);">
+                        <source src="src/assets/video-camadas.mp4" type="video/mp4">
+                    </video>
+                    <div class="absolute inset-0 bg-surface/10 mix-blend-multiply pointer-events-none"></div>
+                </div>
+            </div>
+            
+            <!-- Steps Below Video -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 parallax-text relative z-10" data-speed="1.15">
+                <!-- Step 1 -->
+                <div class="gsap-reveal p-8 md:p-10 rounded-[2rem] bg-gradient-to-b from-white/[0.08] to-transparent border border-white/[0.05] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.1)] backdrop-blur-2xl relative overflow-hidden group hover:-translate-y-2 transition-transform duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]">
+                    <div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700 blur-3xl pointer-events-none"></div>
+                    <span class="relative font-label-lg text-label-lg text-primary mb-8 block border-b border-white/10 pb-6 group-hover:border-primary/30 transition-colors duration-500">01</span>
+                    <h3 class="relative font-headline-sm text-headline-sm text-on-surface mb-4 group-hover:text-white transition-colors duration-500">Concepção</h3>
+                    <p class="relative font-body-md text-body-md text-on-surface-variant text-sm leading-relaxed group-hover:text-on-surface transition-colors duration-500">O mergulho profundo na essência do espaço e nas narrativas de quem o habita, definindo a alma do projeto.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="gsap-reveal delay-100 p-8 md:p-10 rounded-[2rem] bg-gradient-to-b from-white/[0.08] to-transparent border border-white/[0.05] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.1)] backdrop-blur-2xl relative overflow-hidden group hover:-translate-y-2 transition-transform duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]">
+                    <div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700 blur-3xl pointer-events-none"></div>
+                    <span class="relative font-label-lg text-label-lg text-primary mb-8 block border-b border-white/10 pb-6 group-hover:border-primary/30 transition-colors duration-500">02</span>
+                    <h3 class="relative font-headline-sm text-headline-sm text-on-surface mb-4 group-hover:text-white transition-colors duration-500">Curadoria</h3>
+                    <p class="relative font-body-md text-body-md text-on-surface-variant text-sm leading-relaxed group-hover:text-on-surface transition-colors duration-500">Seleção rigorosa de materiais nobres, mobiliário autoral e obras de arte, criando um diálogo visual harmonioso.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="gsap-reveal delay-200 p-8 md:p-10 rounded-[2rem] bg-gradient-to-b from-white/[0.08] to-transparent border border-white/[0.05] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.1)] backdrop-blur-2xl relative overflow-hidden group hover:-translate-y-2 transition-transform duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]">
+                    <div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700 blur-3xl pointer-events-none"></div>
+                    <span class="relative font-label-lg text-label-lg text-primary mb-8 block border-b border-white/10 pb-6 group-hover:border-primary/30 transition-colors duration-500">03</span>
+                    <h3 class="relative font-headline-sm text-headline-sm text-on-surface mb-4 group-hover:text-white transition-colors duration-500">Execução</h3>
+                    <p class="relative font-body-md text-body-md text-on-surface-variant text-sm leading-relaxed group-hover:text-on-surface transition-colors duration-500">Materialização do conceito com precisão técnica e atenção obsessiva a cada detalhe construtivo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="dark-air px-margin-mobile md:px-margin-desktop bg-background" id="portfolio">
+        <div class="max-w-container-max-width mx-auto">
+            <div class="flex justify-between items-end mb-16 gold-divider pb-4 gsap-reveal">
+                <h2 class="font-headline-md text-headline-lg-mobile md:text-headline-lg text-on-background">Projetos Selecionados</h2>
+                <a class="hidden md:inline-flex items-center gap-2 font-label-lg text-label-lg text-primary uppercase tracking-widest hover:opacity-80 transition-opacity interactive-element" href="#">
+                    Ver todos <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+            </div>
+            
+            <!-- Bento Grid Portfolio -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[300px] md:auto-rows-[350px]">
+                
+                <!-- Project 1 (Large) -->
+                <div class="md:col-span-2 md:row-span-2 relative group overflow-hidden bg-surface-container-lowest interactive-element gsap-reveal">
+                    <img alt="Projeto Sala" class="w-full h-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 opacity-90 group-hover:opacity-100" src="src/assets/projeto-sala.png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-2">Residência Vértice</h3>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">São Paulo, SP</p>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="md:col-span-1 md:row-span-1 relative group overflow-hidden bg-surface-container-lowest interactive-element gsap-reveal">
+                    <img alt="Projeto Cozinha" class="w-full h-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 opacity-90 group-hover:opacity-100" src="src/assets/projeto-cozinha.png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-1">Apartamento Âmbar</h3>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Rio de Janeiro, RJ</p>
+                    </div>
+                </div>
+                
+                <!-- Project 3 (Tall) -->
+                <div class="md:col-span-1 md:row-span-2 relative group overflow-hidden bg-surface-container-lowest interactive-element gsap-reveal">
+                    <img alt="Projeto Quarto" class="w-full h-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 opacity-90 group-hover:opacity-100" src="src/assets/projeto-quarto.png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-2">Cobertura Neblina</h3>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Curitiba, PR</p>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="md:col-span-1 md:row-span-1 relative group overflow-hidden bg-surface-container-lowest interactive-element gsap-reveal">
+                    <img alt="Projeto Biblioteca" class="w-full h-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 opacity-90 group-hover:opacity-100" src="src/assets/projeto-biblioteca.png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-1">Estúdio Prisma</h3>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">São Paulo, SP</p>
+                    </div>
+                </div>
+
+                <!-- Row 2 of Grid -->
+                <!-- Project 5 (Tall) -->
+                <div class="md:col-span-1 md:row-span-2 relative group overflow-hidden bg-surface-container-lowest interactive-element gsap-reveal">
+                    <img alt="Projeto Banheiro" class="w-full h-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 opacity-90 group-hover:opacity-100" src="src/assets/projeto-banheiro.png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-2">Casa Granito</h3>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Belo Horizonte, MG</p>
+                    </div>
+                </div>
+
+                <!-- Project 6 (Large) -->
+                <div class="md:col-span-2 md:row-span-2 relative group overflow-hidden bg-surface-container-lowest interactive-element gsap-reveal">
+                    <img alt="Projeto Sala 2" class="w-full h-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 opacity-90 group-hover:opacity-100" src="src/assets/projeto-sala-2.png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-2">Residência Carvalho</h3>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">São Paulo, SP</p>
+                    </div>
+                </div>
+
+                <!-- Project 7 (Tall) -->
+                <div class="md:col-span-1 md:row-span-2 relative group overflow-hidden bg-surface-container-lowest interactive-element gsap-reveal">
+                    <img alt="Projeto Terracota" class="w-full h-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 opacity-90 group-hover:opacity-100" src="src/assets/projeto-terracota.png" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-2">Galeria Ocre</h3>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Brasília, DF</p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-12 text-center md:hidden">
+                <a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary uppercase tracking-widest hover:opacity-80 transition-opacity interactive-element" href="#">
+                    Ver todos <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="dark-air px-margin-mobile md:px-margin-desktop bg-surface-container-lowest" id="vision">
+        <div class="max-w-container-max-width mx-auto flex flex-col md:flex-row gap-gutter items-center">
+            
+            <div class="md:w-1/2 relative gsap-reveal">
+                <div class="aspect-[3/4] w-full overflow-hidden ghost-border p-4">
+                    <img alt="Marina Vasconcelos" class="w-full h-full object-cover grayscale opacity-80" src="https://picsum.photos/seed/marina/800/1000" />
+                </div>
+                <!-- Decorative element -->
+                <div class="absolute -bottom-8 -right-8 w-32 h-32 border border-primary/30 z-0 hidden md:block"></div>
+            </div>
+            
+            <div class="md:w-1/2 flex flex-col justify-center mt-12 md:mt-0 md:pl-16 relative z-10">
+                <h2 class="font-headline-md text-headline-lg-mobile md:text-headline-lg text-primary mb-2 gsap-reveal">Marina Vasconcelos</h2>
+                <h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-widest mb-8 gsap-reveal">A Alma por trás do Aura</h3>
+                
+                <p class="font-body-lg text-body-lg text-on-surface mb-6 gsap-reveal">
+                    Acreditamos que o verdadeiro luxo não grita; ele sussurra. É encontrado no rigor das proporções, na pureza dos materiais e na intenção por trás de cada escolha.
+                </p>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-10 gsap-reveal">
+                    O Studio Aura nasceu do desejo de criar refúgios imersivos que respeitam o silêncio visual. Nossa filosofia de "Luxo Discreto" rejeita o excesso em favor de ambientes que convidam à contemplação e oferecem uma experiência sensorial profunda e curada.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-background border-t border-outline-variant/30">
+        <div class="max-w-container-max-width mx-auto">
+            <h2 class="font-label-lg text-label-lg text-primary uppercase tracking-widest text-center mb-16 gsap-reveal">Perspectivas</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <!-- Quote 1 -->
+                <div class="flex flex-col gap-6 gsap-reveal">
+                    <span class="material-symbols-outlined text-4xl text-surface-variant">format_quote</span>
+                    <p class="font-headline-sm text-headline-sm text-on-surface italic leading-relaxed">
+                        "A capacidade do Studio Aura de transformar o vazio em algo palpável e elegante é extraordinária. Meu espaço agora reflete uma calma monumental."
+                    </p>
+                    <div>
+                        <p class="font-label-lg text-label-lg text-primary uppercase tracking-widest">C. M.</p>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Empresário</p>
+                    </div>
+                </div>
+                
+                <!-- Quote 2 -->
+                <div class="flex flex-col gap-6 gsap-reveal delay-100">
+                    <span class="material-symbols-outlined text-4xl text-surface-variant">format_quote</span>
+                    <p class="font-headline-sm text-headline-sm text-on-surface italic leading-relaxed">
+                        "O nível de detalhe construtivo e a curadoria de materiais trouxeram uma sofisticação silenciosa que eu nem sabia que desejava. Impecável."
+                    </p>
+                    <div>
+                        <p class="font-label-lg text-label-lg text-primary uppercase tracking-widest">L. F.</p>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Colecionadora de Arte</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="dark-air px-margin-mobile md:px-margin-desktop bg-surface" id="contact">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row gap-16">
+            
+            <div class="md:w-1/2">
+                <h2 class="font-headline-md text-headline-lg-mobile md:text-headline-lg text-primary mb-6 gsap-reveal">Entre em contato</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-12 gsap-reveal">Inicie uma conversa sobre como podemos dar forma à sua visão.</p>
+                
+                <div class="space-y-8 gsap-reveal">
+                    <div>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2">Estúdio</p>
+                        <p class="font-body-md text-body-md text-on-surface leading-relaxed">Av. Faria Lima, 3000<br/>São Paulo, SP</p>
+                    </div>
+                    <div>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2">Contato</p>
+                        <p class="font-body-md text-body-md text-on-surface leading-relaxed">contato@studioaura.com.br<br/>+55 11 99999-0000</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 gsap-reveal">
+                <form class="flex flex-col gap-10">
+                    <div class="relative group">
+                        <label class="absolute -top-4 left-0 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest transition-colors group-focus-within:text-primary" for="name">Nome</label>
+                        <input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-3 font-body-md text-on-surface text-body-md placeholder-transparent interactive-element" id="name" name="name" placeholder="Nome" type="text"/>
+                    </div>
+                    <div class="relative group mt-4">
+                        <label class="absolute -top-4 left-0 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest transition-colors group-focus-within:text-primary" for="email">E-mail</label>
+                        <input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-3 font-body-md text-on-surface text-body-md placeholder-transparent interactive-element" id="email" name="email" placeholder="E-mail" type="email"/>
+                    </div>
+                    <div class="relative group mt-4">
+                        <label class="absolute -top-4 left-0 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest transition-colors group-focus-within:text-primary" for="project_type">Tipo de Projeto</label>
+                        <select class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-3 font-body-md text-on-surface text-body-md appearance-none interactive-element cursor-pointer" id="project_type" name="project_type">
+                            <option class="bg-surface text-on-surface" value="residencial">Residencial</option>
+                            <option class="bg-surface text-on-surface" value="comercial">Comercial</option>
+                            <option class="bg-surface text-on-surface" value="consultoria">Consultoria</option>
+                        </select>
+                    </div>
+                    
+                    <div class="magnetic-wrap mt-8 self-start">
+                        <button class="magnetic-target inline-flex items-center justify-center px-8 py-4 bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-widest hover:bg-primary-container transition-colors duration-300 interactive-element" type="submit">
+                            Enviar Mensagem
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="w-full px-margin-mobile md:px-margin-desktop py-section-padding flex flex-col md:flex-row justify-between items-start gap-gutter bg-surface-container-lowest border-t border-primary/10 relative z-10">
+        <div class="font-display-lg text-headline-md text-primary">STUDIO AURA</div>
+        <div class="flex flex-col md:flex-row gap-12 md:gap-24">
+            <div class="flex flex-col gap-4">
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 interactive-element" href="#">Instagram</a>
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 interactive-element" href="#">LinkedIn</a>
+                <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 interactive-element" href="#">Pinterest</a>
+            </div>
+            <div class="font-body-md text-body-md text-on-surface-variant self-end mt-12 md:mt-0 opacity-50 uppercase tracking-widest text-[10px]">
+                © 2024 STUDIO AURA.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Magnetic) -->
+    <div class="fixed bottom-8 right-8 z-50 magnetic-wrap">
+        <a class="magnetic-target w-16 h-16 bg-surface-container-high border border-outline-variant/30 rounded-full flex items-center justify-center text-primary shadow-2xl hover:bg-primary hover:text-on-primary transition-colors duration-300 interactive-element" href="#">
+            <svg class="w-8 h-8" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.003 2a9.974 9.974 0 0 1 7.07 2.932l.148 .153a10 10 0 0 1 0 13.834l-.148 .153a9.974 9.974 0 0 1 -13.064 .62l-3.328 1.109a1 1 0 0 1 -1.265 -1.265l1.109 -3.328a9.974 9.974 0 0 1 .62 -13.064l.153 -.148a9.974 9.974 0 0 1 8.705 -1l.08 .027z" opacity="0.2"/>
+                <path d="M16.146 11.233a2.41 2.41 0 0 1 1.057 1.942l.004 .213c0 1.258 -.897 2.378 -2.155 2.656c-1.348 .298 -2.71 .069 -3.896 -.655a15.894 15.894 0 0 1 -3.208 -2.593a15.894 15.894 0 0 1 -2.593 -3.208c-.724 -1.186 -.953 -2.548 -.655 -3.896c.278 -1.258 1.398 -2.155 2.656 -2.155c.801 0 1.542 .388 1.986 1.025l1.096 1.565c.421 .602 .532 1.365 .3 2.05l-.13 .39a1.01 1.01 0 0 0 .19 1.066l.056 .058l.191 .18a10.976 10.976 0 0 0 1.621 1.238l.142 .085a1.01 1.01 0 0 0 1.099 -.132l.34 -.289c.563 -.48 1.35 -.594 2.029 -.308l1.637 .691a2 2 0 0 1 .033 -.018z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- Scripts for Premium Interactions (Vanilla + GSAP + Lenis) -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <script>
+        // 1. Smooth Scrolling with Lenis
+        const lenis = new Lenis({
+            duration: 1.2,
+            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // https://www.desmos.com/calculator/brs54l4xou
+            direction: 'vertical',
+            gestureDirection: 'vertical',
+            smooth: true,
+            mouseMultiplier: 1,
+            smoothTouch: false,
+            touchMultiplier: 2,
+            infinite: false,
+        });
+
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        // Sync GSAP ScrollTrigger with Lenis
+        gsap.registerPlugin(ScrollTrigger);
+        
+        lenis.on('scroll', ScrollTrigger.update);
+        
+        gsap.ticker.add((time)=>{
+            lenis.raf(time * 1000);
+        });
+        
+        gsap.ticker.lagSmoothing(0);
+
+        // 2. Custom Cursor Logic
+        const cursor = document.getElementById('custom-cursor');
+        const interactiveElements = document.querySelectorAll('.interactive-element, a, button, input, select');
+
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        interactiveElements.forEach(el => {
+            el.addEventListener('mouseenter', () => cursor.classList.add('active'));
+            el.addEventListener('mouseleave', () => cursor.classList.remove('active'));
+        });
+
+        // 3. Magnetic Buttons (Vanilla JS physics)
+        const magneticWraps = document.querySelectorAll('.magnetic-wrap');
+        
+        magneticWraps.forEach(wrap => {
+            const target = wrap.querySelector('.magnetic-target');
+            
+            wrap.addEventListener('mousemove', (e) => {
+                const position = wrap.getBoundingClientRect();
+                const x = e.clientX - position.left - position.width / 2;
+                const y = e.clientY - position.top - position.height / 2;
+                
+                // Spring effect
+                gsap.to(target, {
+                    x: x * 0.4,
+                    y: y * 0.4,
+                    duration: 1,
+                    ease: "power3.out"
+                });
+            });
+            
+            wrap.addEventListener('mouseleave', () => {
+                gsap.to(target, {
+                    x: 0,
+                    y: 0,
+                    duration: 1,
+                    ease: "elastic.out(1, 0.3)"
+                });
+            });
+        });
+
+        // 4. GSAP Scroll Reveals
+        const revealElements = document.querySelectorAll('.gsap-reveal');
+        
+        revealElements.forEach(el => {
+            // Apply delay based on class if exists (e.g. delay-100)
+            let delay = 0;
+            if(el.classList.contains('delay-100')) delay = 0.1;
+            if(el.classList.contains('delay-200')) delay = 0.2;
+            
+            gsap.to(el, {
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 85%",
+                    toggleActions: "play none none reverse"
+                },
+                y: 0,
+                opacity: 1,
+                duration: 1.2,
+                delay: delay,
+                ease: "power3.out"
+            });
+        });
+
+        // 5. Cinematic Video Scrub & Pin
+        const cinematicWrapper = document.querySelector('.cinematic-wrapper');
+        const cinematicVideo = document.querySelector('.cinematic-video');
+        
+        if (cinematicWrapper && cinematicVideo) {
+            const setupScrub = () => {
+                // Ensure video is paused
+                cinematicVideo.pause();
+                const duration = cinematicVideo.duration || 5;
+
+                const tl = gsap.timeline({
+                    scrollTrigger: {
+                        trigger: cinematicWrapper,
+                        start: "center center", 
+                        end: "+=150%", // Pins for 1.5x the viewport height
+                        pin: true,
+                        scrub: 1, // Tighter scrubbing for better reverse feel
+                        invalidateOnRefresh: true, // Fixes resizing issues
+                        anticipatePin: 1 // Prevents jumpiness when pin starts
+                    }
+                });
+
+                // Scrub the video timeline
+                tl.to(cinematicVideo, {
+                    currentTime: duration,
+                    duration: 1,
+                    ease: "none"
+                }, 0);
+
+                // Add parallax depth scale
+                tl.fromTo(cinematicVideo, 
+                    { scale: 1 }, 
+                    { scale: 1.15, duration: 1, ease: "none" }, 
+                0);
+            };
+
+            // Fix double execution bug causing DOM duplication and heavy jitter
+            let isSetup = false;
+            const initScrub = () => {
+                if (isSetup) return;
+                isSetup = true;
+                setupScrub();
+            };
+
+            if (cinematicVideo.readyState >= 2) {
+                initScrub();
+            } else {
+                cinematicVideo.addEventListener('loadeddata', initScrub);
+            }
+        }
+
+        // 6. Text Parallax Effects
+        const parallaxTexts = document.querySelectorAll('.parallax-text');
+        parallaxTexts.forEach(el => {
+            const speed = el.getAttribute('data-speed') || 1;
+            // 1 means normal scroll. <1 means slower. >1 means faster.
+            gsap.to(el, {
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top bottom",
+                    end: "bottom top",
+                    scrub: 1
+                },
+                y: (i, target) => {
+                    const movement = (1 - speed) * 150;
+                    return movement;
+                },
+                ease: "none"
+            });
+        });
+
+        // 7. Header State on Scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-lg');
+                navbar.style.borderBottomColor = 'rgba(255,255,255,0.1)';
+            } else {
+                navbar.classList.remove('shadow-lg');
+                navbar.style.borderBottomColor = 'transparent';
+            }
+        });
+    </script>
+</body>
+</html>
